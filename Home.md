@@ -1,11 +1,6 @@
-Quiz Game Application Protocol
-Table of Contents
-[Connection](https://github.com/yhc6563/quiz_network_application/wiki/_new#connection)
-[Message Formats](https://github.com/yhc6563/quiz_network_application/wiki/_new#message-formats)
-[Protocol Flow](https://github.com/yhc6563/quiz_network_application/wiki/_new#protocol-flow)
-[Exception Handling](https://github.com/yhc6563/quiz_network_application/wiki/_new#exception-handling)
-[Multi-Client Support](https://github.com/yhc6563/quiz_network_application/wiki/_new#multi-client-support)
-1. Connection
+# Quiz Game Application Protocol
+
+## 1. Connection
 클라이언트가 서버에 접속할 때, 서버는 클라이언트의 연결을 기다립니다.
 클라이언트가 서버와 연결을 하면, 서버는 Socket을 통해 클라이언트와 연결됩니다.
 연결 완료 후, 클라이언트는 서버가 보내는 퀴즈 메시지를 받습니다.
